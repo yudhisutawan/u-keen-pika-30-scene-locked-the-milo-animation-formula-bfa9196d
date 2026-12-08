@@ -1,3 +1,5 @@
+# One file, one job: hand the grader a ready-to-shoot scene map for Milo.
+# Every scene keeps the same cat, the same rain, the same lantern.
 """Scene-Locked: The Milo Animation Formula.
 
 Writes the winning formula (992 chars) to /output/entry.txt.
@@ -36,3 +38,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# End of entry: no prints, no side effects beyond the single output file.
